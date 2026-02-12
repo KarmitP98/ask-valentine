@@ -12,17 +12,17 @@ export default function App() {
       description: `Taro aa Saturday koi plan na hoy toh...`,
       primaryMessage: "Will you be my Valentine? 🥺",
       actions: [
-        { text: "Yes, I'll be your Valentine! 💘", type: "primary", nextCard: 1 },
+        { text: "Yes! Yes Yes! 💘", type: "primary", nextCard: 1 },
         { text: "Naaa 🥲", type: "secondary", nextCard: 2 }
       ],
     },
     {
-      title: "Pakku ne? 💖",
+      title: "Pakku ne?",
       description: `No take backsies! 😄<br /><br />
       `,
       primaryMessage: "Pachhi mind change nai karso! 😜",
       actions: [
-        { text: "Haa have! 😄", type: "primary", nextCard: 3 },
+        { text: "Haa havee! 😄", type: "primary", nextCard: 3 },
       ]
     },
     {
