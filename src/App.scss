@@ -1,0 +1,116 @@
+.app-root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.app-root {
+    width: 100vw;
+    height: 100vh;
+    background: lightpink;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    z-index: 2;
+}
+
+.card-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #C9184A;
+    text-align: center;
+}
+
+.card-content {
+    color: black;
+    text-align: center;
+}
+
+.card-description {
+    font-size: 24px;
+    color: black;
+    text-align: center;
+}
+
+.card-actions {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-direction: column;
+}
+
+.primary {
+    background-color: darkred;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.primary:hover {
+    background-color: crimson;
+}
+
+.secondary {
+    background-color: lightgray;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.secondary:hover {
+    background-color: gray;
+}
+
+.primary-font {
+    font-weight: bold;
+    font-size: 28px;
+    color: darkred;
+}
+
+.card-information {
+    font-size: 20px;
+    color: black;
+    text-align: center;
+
+    a {
+        color: darkred;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    a:visited {
+        color: darkred;
+    }
+}
