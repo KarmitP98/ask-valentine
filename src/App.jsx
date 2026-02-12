@@ -46,7 +46,8 @@ export default function App() {
 
   return (
     <div className="app-root">
-      <h2 style={styles.title}>Can I ask you something? 💖</h2>
+      <h2 style={styles.title}>Pooja 💖</h2>
+      <h2 style={styles.title}>Can I ask you something?</h2>
       <div className="container">
         <section className="card">
           <div className="card-title">{cards[currentCard].title}</div>
